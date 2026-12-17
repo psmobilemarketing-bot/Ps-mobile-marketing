@@ -28,8 +28,8 @@ assets/ps-mobile-autopilot.mp4
 
 No code change needed — the `<video>` player in `index.html` already points at that path. Note: HeyGen download may require a paid plan / watermark removal decision by Patricia.
 
-## Annie widget
-The "Meet Annie" section has a placeholder area. Paste Annie's widget embed code into the `.widget` div in `index.html` when ready. Annie is labelled AI presenter, speaking avatar, not live chat.
+## PatriciAnne widget
+The "Meet PatriciAnne" section embeds the PatriciAnne Lovable widget iframe in `index.html`, with a direct Stripe $750 audit button beside it. PatriciAnne is labelled AI presenter, speaking avatar, not live chat.
 
 ## Funnel (gated, one path)
 Hero → Autopilot video → $750 AI Readiness Audit (credited 100% toward first build within 30 days) →
